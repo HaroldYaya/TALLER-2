@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Clientes</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <aside>
+
+        <div class="logo">
+            MI APP
+        </div>
+
+        <a href="/">
+            Inicio
+        </a>
+
+        <a href="/clientes" class="activo">
+            Clientes
+        </a>
+
+        <a href="/contacto">
+            Contacto
+        </a>
+
+    </aside>
+
+
+    <main>
+
+        <div class="cabecera">
+
+            <div>
+
+                <span class="etiqueta">
+                    ADMINISTRACIÓN
+                </span>
+
+                <h1>
+                    Clientes
+                </h1>
+
+            </div>
+
+
+            <a href="{{ url_for('crear_cliente') }}"
+               class="boton">
+
+                + Nuevo cliente
+
+            </a>
+
+        </div>
+
+
+        <div class="tabla-box">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+                        <th>Nombre</th>
+                        <th>Apellido</th>
+                        <th>Correo</th>
+                        <th>Acciones</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    {% for cliente in clientes %}
+
+                    <tr>
+
+                        <td>
+                            {{ cliente.id }}
+                        </td>
+
+                        <td>
+                            {{ cliente.nombre }}
+                        </td>
+
+                        <td>
+                            {{ cliente.apellido }}
+                        </td>
+
+                        <td>
+                            {{ cliente.correo }}
+                        </td>
+
+                        <td>
+
+                            <a
+                                href="{{ url_for('editar_cliente', id=cliente.id) }}"
+                                class="editar">
+                                Editar
+                            </a>
+
+
+                            <a
+                                href="{{ url_for('eliminar_cliente', id=cliente.id) }}"
+                                class="eliminar"
+                                onclick="return confirm('¿Eliminar este cliente?')">
+                                Eliminar
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,275 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+
+/* =========================
+   ESTRUCTURA
+   ========================= */
+
+.contenedor {
+    display: flex;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   MENU LATERAL
+   ========================= */
+
+aside {
+    width: 230px;
+    background: #111827;
+    padding: 30px 20px;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 40px;
+}
+
+aside a {
+    display: block;
+    text-decoration: none;
+    color: #cbd5e1;
+    padding: 14px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+aside a:hover,
+aside a.activo {
+    background: #334155;
+    color: white;
+}
+
+
+/* =========================
+   CONTENIDO
+   ========================= */
+
+main {
+    flex: 1;
+    padding: 50px;
+}
+
+h1 {
+    font-size: 36px;
+    margin: 10px 0;
+}
+
+p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   ETIQUETA
+   ========================= */
+
+.etiqueta {
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #64748b;
+}
+
+
+/* =========================
+   INICIO
+   ========================= */
+
+.bienvenida {
+    background: white;
+    padding: 50px;
+    border-radius: 18px;
+    margin-bottom: 25px;
+}
+
+.bienvenida h1 {
+    font-size: 42px;
+}
+
+.bienvenida p {
+    margin-bottom: 30px;
+}
+
+
+/* =========================
+   BOTONES
+   ========================= */
+
+.boton {
+    display: inline-block;
+    border: none;
+    text-decoration: none;
+    background: #2563eb;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.boton:hover {
+    background: #1d4ed8;
+}
+
+
+/* =========================
+   TARJETAS
+   ========================= */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.tarjeta {
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.tarjeta h3 {
+    margin-bottom: 10px;
+}
+
+.tarjeta a {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+
+/* =========================
+   TABLA
+   ========================= */
+
+.cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.tabla-box {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    padding: 18px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background: #f8fafc;
+}
+
+.editar {
+    color: #2563eb;
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.eliminar {
+    color: #dc2626;
+    text-decoration: none;
+}
+
+
+/* =========================
+   FORMULARIO
+   ========================= */
+
+.form-box {
+    max-width: 600px;
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+}
+
+form {
+    margin-top: 30px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 20px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.form-buttons {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.cancelar {
+    padding: 12px 20px;
+    text-decoration: none;
+    color: #475569;
+}
+
+
+/* =========================
+   CONTACTO
+   ========================= */
+
+.pagina {
+    background: white;
+    padding: 40px;
+    border-radius: 18px;
+}
+
+.contacto-box {
+    margin-top: 30px;
+    display: grid;
+    gap: 15px;
+}
+
+.contacto-box div {
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 10px;
+}
+
+.contacto-box strong {
+    display: block;
+    margin-bottom: 5px;
+}

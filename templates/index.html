@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Inicio</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <aside>
+
+        <div class="logo">
+            MI APP
+        </div>
+
+        <a href="/" class="activo">
+            Inicio
+        </a>
+
+        <a href="/clientes">
+            Clientes
+        </a>
+
+        <a href="/contacto">
+            Contacto
+        </a>
+
+    </aside>
+
+
+    <main>
+
+        <section class="bienvenida">
+
+            <span class="etiqueta">
+                FLASK
+            </span>
+
+            <h1>
+                Bienvenido a mi aplicación
+            </h1>
+
+            <p>
+                Sistema básico desarrollado con Python y Flask.
+            </p>
+
+            <a href="/clientes" class="boton">
+                Ver clientes
+            </a>
+
+        </section>
+
+
+        <section class="tarjetas">
+
+            <div class="tarjeta">
+
+                <h3>
+                    Clientes
+                </h3>
+
+                <p>
+                    Administra los datos de tus clientes.
+                </p>
+
+                <a href="/clientes">
+                    Ver lista →
+                </a>
+
+            </div>
+
+
+            <div class="tarjeta">
+
+                <h3>
+                    Contacto
+                </h3>
+
+                <p>
+                    Consulta nuestra información de contacto.
+                </p>
+
+                <a href="/contacto">
+                    Ver contacto →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
